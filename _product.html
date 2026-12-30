@@ -1,0 +1,1 @@
+<article class="product"><a href="{{url_for('product',pid=p.id)}}"><img src="{{p.image}}" alt="{{p.name}}"><h3>{{p.name}}</h3><small>(2–7 yrs)</small><b class="price">GH₵{{'%.2f'|format(selling(p))}}</b></a><form method="post" action="{{url_for('add',pid=p.id)}}"><button class="pinkbtn">🛒 Add to Cart</button></form></article>

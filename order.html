@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="heading"><h1>Order Tracking</h1></div>{% if o %}<div class="orderbox"><h2>{{o.code}}</h2><p>{{o.name}} · {{o.phone}}</p><h3>Status: {{o.status}}</h3><p>{{o.items}}</p><b>GH₵{{'%.2f'|format(o.total)}}</b></div>{% else %}<p>Order not found. Check your tracking number.</p>{% endif %}{% endblock %}
